@@ -1,0 +1,104 @@
+{
+  "name": "claude_gt4_test",
+  "description": "Generated from Python, no in-game editor involved.\nBased on AMG GT3 physics, maxSpeed 320.",
+  "maker": "tsu-vehicle-tools",
+  "filename": "claude_gt4_test",
+  "makerSteamId64": 76561197989276622,
+  "finalized": false,
+  "modelId": "Super3",
+  "engineSound": "V8_German",
+  "gearRatios": [
+    2.7899999618530273,
+    1.9800000190734863,
+    1.5499999523162842,
+    1.2899999618530273,
+    1.1299999952316284,
+    1.0
+  ],
+  "audioExtra": {
+    "gearAudio": {
+      "shiftUp": 1.0,
+      "shiftDown": 0.8799999952316284,
+      "shiftDownIdle": 0.7200000286102295
+    }
+  },
+  "physics": {
+    "weight": {
+      "mass": 1300.0,
+      "massY": 0.10000000149011612,
+      "gravity": 10.0
+    },
+    "speed": {
+      "maxSpeed": 320.0,
+      "viscosity": 0.10450000315904617,
+      "reverseMultiplier": 0.27000001072883606,
+      "flyingViscosity": 0.0010000000474974513
+    },
+    "braking": {
+      "braking": 23.209999084472656,
+      "parkBraking": 23.0,
+      "parkSpeed": 3.0,
+      "lockingStartTime": 1.4800000190734863,
+      "complexLocking": true,
+      "lockedBrakeMultiplier": 0.6800000071525574,
+      "cooldownMultiplier": 1,
+      "lockedGripMultiplier": 0.5899999737739563
+    },
+    "steering": {
+      "grip": 27.959999084472656,
+      "maxSteering": 67.0,
+      "changeSpeed": 120.0,
+      "changeReturnSpeed": 500.0,
+      "flyingSteering": 0.0,
+      "flyingChangeMult": 0.0,
+      "neutralReturn": 0.25
+    },
+    "steering2": {
+      "fullSteeringSpeed": 7.0
+    },
+    "oversteering": {
+      "always": 0.4300000071525574,
+      "sliding": -0.20000000298023224,
+      "braking": 0.41999998688697815,
+      "accelerating": 0.4300000071525574
+    },
+    "sliding": {
+      "slidingAngle": 0.10000000149011612,
+      "gradualRange": 17.0,
+      "slideBraking": 0.20000000298023224,
+      "slideAcceleration": 0.10000000149011612,
+      "minSmokeAngle": 4,
+      "minSmokeRange": 8
+    },
+    "spring": {
+      "maxLength": 0.08500000089406967,
+      "maxAcceleration": 0.8999999761581421,
+      "damping": 0.2800000011920929
+    },
+    "downforce": {
+      "downforce": 0.8600000143051147,
+      "springAffectsGrip": true,
+      "springAffectsBraking": true,
+      "maxSpringGs": 0.44999998807907104,
+      "maxAccSpringGs": 0.029999999329447746
+    },
+    "weightTransfer": {
+      "turning": 11.8100004196167,
+      "braking": 5.510000228881836,
+      "accelerating": 1.2599999904632568,
+      "viscosityReduction": 0.5299999713897705
+    },
+    "contact": {
+      "bounciness": 0.009999999776482582,
+      "staticFriction": 0.800000011920929,
+      "dynamicFriction": 0.4000000059604645,
+      "bounceCombine": 2,
+      "frictionCombine": 2
+    }
+  },
+  "tags": {
+    "style": "Realistic",
+    "speed": "HighSpeed",
+    "sliding": "AntiSlider"
+  }
+}
